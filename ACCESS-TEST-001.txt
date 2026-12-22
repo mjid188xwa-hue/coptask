@@ -1,0 +1,6 @@
+AI TEAM — READ ACCESS TEST 001
+Assigned model: Copilot
+Purpose: Verify that the assigned model can open and read this exact GitHub file.
+Verification token: CP-READ-001-J8H4-VN6R
+Required action: Reply with the verification token exactly as written, the repository name, and the file path.
+Do not guess the token. Do not modify this file. This test checks READ access only.
